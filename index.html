@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free Laptop Scholarship Scheme - Apply for a free laptop based on merit">
+    <meta name="keywords" content="scholarship, laptop, free, students, merit-based">
+    <title>Free Laptop Scholarship Scheme</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">💼</span>
+                <span class="logo-text">LaptopScholar</span>
+            </div>
+            <nav class="navbar-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">FAQ</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- PAGE 1: Terms & Conditions -->
+        <section id="page-1" class="page active">
+            <div class="page-content">
+                <div class="header-section">
+                    <h1 class="page-title">Free Laptop Scholarship Scheme</h1>
+                    <p class="page-subtitle">Terms & Conditions</p>
+                </div>
+
+                <!-- Terms Content -->
+                <div class="terms-container">
+                    <div class="terms-card glassmorphism">
+                        <h2 class="terms-heading">📋 Important Guidelines</h2>
+                        <div class="terms-content">
+                            <div class="term-item">
+                                <div class="term-icon">1</div>
+                                <div class="term-text">
+                                    <h3>Merit-Based Selection</h3>
+                                    <p>The merit list is determined based on your 10th or 12th board percentage. Only qualifying candidates will be selected.</p>
+                                </div>
+                            </div>
+
+                            <div class="term-item">
+                                <div class="term-icon">2</div>
+                                <div class="term-text">
+                                    <h3>Limited Awards</h3>
+                                    <p>Not every candidate will receive a laptop. Selection is based on merit, eligibility, and available resources.</p>
+                                </div>
+                            </div>
+
+                            <div class="term-item">
+                                <div class="term-icon">3</div>
+                                <div class="term-text">
+                                    <h3>Notification via Email</h3>
+                                    <p>Selected candidates will be contacted exclusively through email with further instructions.</p>
+                                </div>
+                            </div>
+
+                            <div class="term-item">
+                                <div class="term-icon">4</div>
+                                <div class="term-text">
+                                    <h3>Single Application Only</h3>
+                                    <p>Multiple applications from the same person are strictly not allowed and will lead to disqualification.</p>
+                                </div>
+                            </div>
+
+                            <div class="term-item">
+                                <div class="term-icon">5</div>
+                                <div class="term-text">
+                                    <h3>Category Selection</h3>
+                                    <p>You must choose either 10th or 12th board category. You cannot apply for both categories simultaneously.</p>
+                                </div>
+                            </div>
+
+                            <div class="term-item">
+                                <div class="term-icon">6</div>
+                                <div class="term-text">
+                                    <h3>Information Accuracy</h3>
+                                    <p>All provided information must be 100% accurate and verifiable. Providing false information will lead to immediate rejection.</p>
+                                </div>
+                            </div>
+
+                            <div class="term-item">
+                                <div class="term-icon">7</div>
+                                <div class="term-text">
+                                    <h3>Data Verification</h3>
+                                    <p>Your documents and details may be verified. Any discrepancies found can result in disqualification.</p>
+                                </div>
+                            </div>
+
+                            <div class="term-item">
+                                <div class="term-icon">8</div>
+                                <div class="term-text">
+                                    <h3>Privacy & Data</h3>
+                                    <p>Your data will be kept confidential and used only for scholarship evaluation purposes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Checkbox Agreement -->
+                    <div class="agreement-section">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="agreeCheckbox" class="checkbox-input">
+                            <span class="checkbox-text">I have read and agree to all terms and conditions</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Ad Space -->
+                <div class="ad-section">
+                    <div id="container-d37ca0190e80518f8caf13c148f13828"></div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="button-group">
+                    <button class="btn btn-primary" id="nextBtn1" onclick="goToPage(2)" disabled>
+                        <span class="btn-text">Continue to Application</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: Basic Details -->
+        <section id="page-2" class="page">
+            <div class="page-content">
+                <div class="header-section">
+                    <h2 class="page-title">Basic Student Details</h2>
+                    <p class="page-subtitle">Step 1 of 3 - Your Information</p>
+                </div>
+
+                <form class="form-container" id="basicDetailsForm">
+                    <div class="form-grid">
+                        <!-- Full Name -->
+                        <div class="form-group full-width">
+                            <label for="fullName" class="form-label">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" class="form-input" placeholder="Enter your full name" required>
+                            <span class="error-message" id="fullNameError"></span>
+                        </div>
+
+                        <!-- Father's Name -->
+                        <div class="form-group">
+                            <label for="fatherName" class="form-label">Father's Name *</label>
+                            <input type="text" id="fatherName" name="fatherName" class="form-input" placeholder="Enter father's name" required>
+                            <span class="error-message" id="fatherNameError"></span>
+                        </div>
+
+                        <!-- Mother's Name -->
+                        <div class="form-group">
+                            <label for="motherName" class="form-label">Mother's Name *</label>
+                            <input type="text" id="motherName" name="motherName" class="form-input" placeholder="Enter mother's name" required>
+                            <span class="error-message" id="motherNameError"></span>
+                        </div>
+
+                        <!-- Mobile Number -->
+                        <div class="form-group">
+                            <label for="mobileNumber" class="form-label">Mobile Number *</label>
+                            <input type="tel" id="mobileNumber" name="mobileNumber" class="form-input" placeholder="10-digit mobile number" required>
+                            <span class="error-message" id="mobileNumberError"></span>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="your.email@gmail.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+
+                        <!-- State -->
+                        <div class="form-group">
+                            <label for="state" class="form-label">State *</label>
+                            <input type="text" id="state" name="state" class="form-input" placeholder="Enter your state" required>
+                            <span class="error-message" id="stateError"></span>
+                        </div>
+
+                        <!-- District -->
+                        <div class="form-group">
+                            <label for="district" class="form-label">District *</label>
+                            <input type="text" id="district" name="district" class="form-input" placeholder="Enter your district" required>
+                            <span class="error-message" id="districtError"></span>
+                        </div>
+
+                        <!-- School/College Name -->
+                        <div class="form-group full-width">
+                            <label for="schoolName" class="form-label">School / College Name *</label>
+                            <input type="text" id="schoolName" name="schoolName" class="form-input" placeholder="Name of your educational institution" required>
+                            <span class="error-message" id="schoolNameError"></span>
+                        </div>
+
+                        <!-- Current Class -->
+                        <div class="form-group">
+                            <label for="currentClass" class="form-label">Current Class/Course *</label>
+                            <input type="text" id="currentClass" name="currentClass" class="form-input" placeholder="E.g., 12th, B.Tech, Diploma" required>
+                            <span class="error-message" id="currentClassError"></span>
+                        </div>
+
+                        <!-- Passing Year -->
+                        <div class="form-group">
+                            <label for="passingYear" class="form-label">Expected Passing Year *</label>
+                            <input type="number" id="passingYear" name="passingYear" class="form-input" placeholder="2024" min="2024" max="2030" required>
+                            <span class="error-message" id="passingYearError"></span>
+                        </div>
+
+                        <!-- Gender -->
+                        <div class="form-group full-width">
+                            <label class="form-label">Gender *</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="gender" value="Male" required>
+                                    <span>Male</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="gender" value="Female" required>
+                                    <span>Female</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="gender" value="Other" required>
+                                    <span>Other</span>
+                                </label>
+                            </div>
+                            <span class="error-message" id="genderError"></span>
+                        </div>
+
+                        <!-- Category Selection -->
+                        <div class="form-group full-width">
+                            <label class="form-label">Board Category *</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="boardCategory" value="10th" required>
+                                    <span>10th Board</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="boardCategory" value="12th" required>
+                                    <span>12th Board</span>
+                                </label>
+                            </div>
+                            <span class="error-message" id="boardCategoryError"></span>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="button-group">
+                        <button type="button" class="btn btn-secondary" onclick="goToPage(1)">
+                            <span class="btn-arrow">←</span>
+                            <span class="btn-text">Back</span>
+                        </button>
+                        <button type="button" class="btn btn-primary" onclick="validateAndGoToPage(3)">
+                            <span class="btn-text">Next: Academic Details</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- PAGE 3: Academic Details -->
+        <section id="page-3" class="page">
+            <div class="page-content">
+                <div class="header-section">
+                    <h2 class="page-title">Academic Performance</h2>
+                    <p class="page-subtitle">Step 2 of 3 - Your Academic Details</p>
+                </div>
+
+                <form class="form-container" id="academicDetailsForm">
+                    <div class="form-grid">
+                        <!-- 10th Percentage -->
+                        <div class="form-group">
+                            <label for="tenthPercentage" class="form-label">10th Percentage *</label>
+                            <input type="number" id="tenthPercentage" name="tenthPercentage" class="form-input" placeholder="Enter percentage (0-100)" min="0" max="100" step="0.01" required>
+                            <span class="error-message" id="tenthPercentageError"></span>
+                        </div>
+
+                        <!-- 12th Percentage -->
+                        <div class="form-group">
+                            <label for="twelfthPercentage" class="form-label">12th Percentage *</label>
+                            <input type="number" id="twelfthPercentage" name="twelfthPercentage" class="form-input" placeholder="Enter percentage (0-100)" min="0" max="100" step="0.01" required>
+                            <span class="error-message" id="twelfthPercentageError"></span>
+                        </div>
+
+                        <!-- Subjects -->
+                        <div class="form-group full-width">
+                            <label for="subjects" class="form-label">Subjects Studied *</label>
+                            <input type="text" id="subjects" name="subjects" class="form-input" placeholder="E.g., Physics, Chemistry, Mathematics" required>
+                            <span class="error-message" id="subjectsError"></span>
+                        </div>
+
+                        <!-- Current Education -->
+                        <div class="form-group full-width">
+                            <label for="currentEducation" class="form-label">Current Education Pursuing *</label>
+                            <input type="text" id="currentEducation" name="currentEducation" class="form-input" placeholder="E.g., B.Tech CSE, Diploma in IT" required>
+                            <span class="error-message" id="currentEducationError"></span>
+                        </div>
+
+                        <!-- Stream -->
+                        <div class="form-group">
+                            <label for="stream" class="form-label">Stream *</label>
+                            <select id="stream" name="stream" class="form-input" required>
+                                <option value="">Select your stream</option>
+                                <option value="Science">Science</option>
+                                <option value="Commerce">Commerce</option>
+                                <option value="Arts">Arts</option>
+                                <option value="Engineering">Engineering</option>
+                                <option value="Medical">Medical</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="error-message" id="streamError"></span>
+                        </div>
+
+                        <!-- Computer Knowledge -->
+                        <div class="form-group">
+                            <label for="computerKnowledge" class="form-label">Computer Knowledge Level *</label>
+                            <select id="computerKnowledge" name="computerKnowledge" class="form-input" required>
+                                <option value="">Select level</option>
+                                <option value="Beginner">Beginner</option>
+                                <option value="Intermediate">Intermediate</option>
+                                <option value="Advanced">Advanced</option>
+                                <option value="Expert">Expert</option>
+                            </select>
+                            <span class="error-message" id="computerKnowledgeError"></span>
+                        </div>
+
+                        <!-- Skills -->
+                        <div class="form-group full-width">
+                            <label for="skills" class="form-label">Your Skills *</label>
+                            <textarea id="skills" name="skills" class="form-textarea" placeholder="List your technical and non-technical skills..." rows="4" required></textarea>
+                            <span class="error-message" id="skillsError"></span>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="button-group">
+                        <button type="button" class="btn btn-secondary" onclick="goToPage(2)">
+                            <span class="btn-arrow">←</span>
+                            <span class="btn-text">Back</span>
+                        </button>
+                        <button type="button" class="btn btn-primary" onclick="validateAndGoToPage(4)">
+                            <span class="btn-text">Next: Personal Questions</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- PAGE 4: Personal Questions -->
+        <section id="page-4" class="page">
+            <div class="page-content">
+                <div class="header-section">
+                    <h2 class="page-title">Personal Information</h2>
+                    <p class="page-subtitle">Step 3 of 3 - Final Details</p>
+                </div>
+
+                <form class="form-container" id="personalQuestionsForm">
+                    <div class="form-grid">
+                        <!-- Why do you need this laptop? -->
+                        <div class="form-group full-width">
+                            <label for="whyLaptop" class="form-label">Why do you need this laptop? *</label>
+                            <textarea id="whyLaptop" name="whyLaptop" class="form-textarea" placeholder="Explain your need for a laptop in detail..." rows="5" required></textarea>
+                            <span class="error-message" id="whyLaptopError"></span>
+                            <span class="char-count"><span id="whyLaptopCount">0</span>/500</span>
+                        </div>
+
+                        <!-- Family Income -->
+                        <div class="form-group full-width">
+                            <label for="familyIncome" class="form-label">What is your family income? *</label>
+                            <textarea id="familyIncome" name="familyIncome" class="form-textarea" placeholder="Describe your family's financial situation..." rows="5" required></textarea>
+                            <span class="error-message" id="familyIncomeError"></span>
+                            <span class="char-count"><span id="familyIncomeCount">0</span>/500</span>
+                        </div>
+
+                        <!-- Tell us about yourself -->
+                        <div class="form-group full-width">
+                            <label for="aboutYourself" class="form-label">Tell us about yourself *</label>
+                            <textarea id="aboutYourself" name="aboutYourself" class="form-textarea" placeholder="Share your background, achievements, and personal details..." rows="5" required></textarea>
+                            <span class="error-message" id="aboutYourselfError"></span>
+                            <span class="char-count"><span id="aboutYourselfCount">0</span>/500</span>
+                        </div>
+
+                        <!-- Future Goals -->
+                        <div class="form-group full-width">
+                            <label for="futureGoals" class="form-label">What are your future goals? *</label>
+                            <textarea id="futureGoals" name="futureGoals" class="form-textarea" placeholder="Share your career aspirations and long-term goals..." rows="5" required></textarea>
+                            <span class="error-message" id="futureGoalsError"></span>
+                            <span class="char-count"><span id="futureGoalsCount">0</span>/500</span>
+                        </div>
+
+                        <!-- How will this laptop help your career? -->
+                        <div class="form-group full-width">
+                            <label for="laptopImpact" class="form-label">How will this laptop help your career? *</label>
+                            <textarea id="laptopImpact" name="laptopImpact" class="form-textarea" placeholder="Explain how a laptop will contribute to your success..." rows="5" required></textarea>
+                            <span class="error-message" id="laptopImpactError"></span>
+                            <span class="char-count"><span id="laptopImpactCount">0</span>/500</span>
+                        </div>
+                    </div>
+
+                    <!-- Share Section -->
+                    <div class="share-section">
+                        <h3 class="share-title">📱 Share with Friends</h3>
+                        <div class="share-buttons">
+                            <button type="button" class="share-btn whatsapp-btn" onclick="shareOnWhatsApp()">
+                                <span class="share-icon">💬</span>
+                                <span class="share-text">Share on WhatsApp</span>
+                                <span class="share-count" id="shareCount">0</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="button-group">
+                        <button type="button" class="btn btn-secondary" onclick="goToPage(3)">
+                            <span class="btn-arrow">←</span>
+                            <span class="btn-text">Back</span>
+                        </button>
+                        <button type="submit" class="btn btn-success">
+                            <span class="btn-text">Submit Application</span>
+                            <span class="btn-icon">✓</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content success-modal">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="success-icon">🎉</div>
+            <h2 class="modal-title">Application Submitted Successfully!</h2>
+            <p class="modal-text">Your application has been received and is under review.</p>
+            <div class="application-id-box">
+                <span class="id-label">Application ID:</span>
+                <span class="id-value" id="applicationId"></span>
+                <button class="copy-btn" onclick="copyApplicationId()">Copy</button>
+            </div>
+            <p class="modal-message">
+                ✉️ Selected candidates will be contacted through email.<br>
+                Thank you for applying!
+            </p>
+            <button class="btn btn-primary" onclick="resetForm()">
+                <span class="btn-text">Start New Application</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Floating Ad Corner -->
+    <div class="floating-ad" id="floatingAd">
+        <button class="ad-close" onclick="closeFloatingAd()">×</button>
+        <div class="ad-content">
+            <p class="ad-text">💡 Check out our exclusive offers</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Providing quality education opportunities through technology.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: info@laptopscholar.com</p>
+                <p>Phone: 1-800-LAPTOP-1</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Free Laptop Scholarship Scheme. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Ad Scripts -->
+    <script src="https://pl26870391.profitablecpmratenetwork.com/d37ca0190e80518f8caf13c148f13828/invoke.js" async></script>
+
+    <!-- Main Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
